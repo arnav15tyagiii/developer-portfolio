@@ -11,6 +11,10 @@ Repository| Description| Tech Stack| Status
 "developer-portfolio" (https://github.com/arnav15tyagiii/developer-portfolio)| This portfolio index| Markdown| Active
 
 ---
+Connect with me 
+-> Github :- https://github.com/arnav15tyagiii
+-> LinkedIn :- www.linkedin.com/in/arnavtyagi15
+-> Email :- arnav15tyagiii@gmail.com
 
 Current Skills
 
