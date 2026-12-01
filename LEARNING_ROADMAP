@@ -1,0 +1,85 @@
+# BCA Cybersecurity Learning Roadmap
+
+--> Student Details
+- Name: Arnav Tyagi
+- Course: BCA Cybersecurity
+- University: K.R. Mangalam University, Gurugram
+- Batch: 2026-2029
+
+# Career Specialisation
+Cybersecurity
+
+# Why I Chose Cybersecurity
+I am interested in cybersecurity, computer systems, networking, ethical hacking,
+and learning how to protect digital information. My goal is to develop practical
+technical skills and understand how security vulnerabilities can be identified
+and prevented.
+
+--> Starting Skill Levels
+- Python: Beginner
+- Linux / Bash: Beginner
+- Git / GitHub: Beginner
+- Networking: Beginner
+- Cybersecurity: Beginner
+- SQL / Databases: Beginner
+
+--> Semester-wise Learning Roadmap
+
+--> Semester 1 - Programming and Computer Fundamentals
+- Learn Python programming fundamentals
+- Understand computer hardware and operating systems
+- Learn Git and GitHub basics
+- Practice basic Linux commands
+- Goal: Build a strong foundation in programming
+
+--> Semester 2 - Linux and Networking Fundamentals
+- Learn Linux filesystem and permissions
+- Practice Bash commands and scripting
+- Understand IP addresses, DNS, HTTP and TCP/UDP
+- Learn networking fundamentals
+- Goal: Understand how computers communicate
+
+--> Semester 3 - Cybersecurity Fundamentals
+- Learn CIA Triad: Confidentiality, Integrity and Availability
+- Understand authentication and authorization
+- Learn common cyber threats and attacks
+- Study password security and encryption basics
+- Goal: Understand fundamental security concepts
+
+--> Semester 4 - Ethical Hacking and Web Security
+- Learn reconnaissance concepts in legal lab environments
+- Study web security fundamentals
+- Understand OWASP Top 10 concepts
+- Practice using security tools in authorised labs
+- Goal: Develop ethical security testing skills
+
+--> Semester 5 - Security Tools and Practical Projects
+- Learn Wireshark fundamentals
+- Explore Nmap in authorised lab environments
+- Practice Python automation for security
+- Study log analysis and vulnerability assessment
+- Goal: Gain practical cybersecurity experience
+
+--> Semester 6 - Advanced Learning and Career Preparation
+- Learn security monitoring fundamentals
+- Explore incident response and digital forensics
+- Develop a cybersecurity portfolio
+- Prepare for internships and entry-level roles
+- Goal: Become internship-ready in cybersecurity
+
+--> Personal Project Ideas
+- Python Password Strength Checker
+- Basic Network Information Tool
+- Log File Analyzer
+- Cybersecurity Awareness Website
+
+--> Monthly Targets
+- Practice Python regularly
+- Improve Linux command-line skills
+- Study networking concepts
+- Complete cybersecurity labs legally
+- Upload projects to GitHub
+
+--> Final Goal
+To develop practical cybersecurity skills, build a strong GitHub
+portfolio, and prepare for internships and a career in cybersecurity.
